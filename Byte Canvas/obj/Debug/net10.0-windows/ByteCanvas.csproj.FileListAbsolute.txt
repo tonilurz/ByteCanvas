@@ -1,0 +1,49 @@
+C:\Users\Tonil\source\repos\ByteCanvas\bin\Debug\net10.0-windows\ByteCanvas.exe
+C:\Users\Tonil\source\repos\ByteCanvas\bin\Debug\net10.0-windows\ByteCanvas.deps.json
+C:\Users\Tonil\source\repos\ByteCanvas\bin\Debug\net10.0-windows\ByteCanvas.runtimeconfig.json
+C:\Users\Tonil\source\repos\ByteCanvas\bin\Debug\net10.0-windows\ByteCanvas.dll
+C:\Users\Tonil\source\repos\ByteCanvas\bin\Debug\net10.0-windows\ByteCanvas.pdb
+C:\Users\Tonil\source\repos\ByteCanvas\obj\Debug\net10.0-windows\ByteCanvas.FormMain.resources
+C:\Users\Tonil\source\repos\ByteCanvas\obj\Debug\net10.0-windows\ByteCanvas.csproj.GenerateResource.cache
+C:\Users\Tonil\source\repos\ByteCanvas\obj\Debug\net10.0-windows\ByteCanvas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tonil\source\repos\ByteCanvas\obj\Debug\net10.0-windows\ByteCanvas.AssemblyInfoInputs.cache
+C:\Users\Tonil\source\repos\ByteCanvas\obj\Debug\net10.0-windows\ByteCanvas.AssemblyInfo.cs
+C:\Users\Tonil\source\repos\ByteCanvas\obj\Debug\net10.0-windows\ByteCanvas.csproj.CoreCompileInputs.cache
+C:\Users\Tonil\source\repos\ByteCanvas\obj\Debug\net10.0-windows\ByteCanvas.dll
+C:\Users\Tonil\source\repos\ByteCanvas\obj\Debug\net10.0-windows\refint\ByteCanvas.dll
+C:\Users\Tonil\source\repos\ByteCanvas\obj\Debug\net10.0-windows\ByteCanvas.pdb
+C:\Users\Tonil\source\repos\ByteCanvas\obj\Debug\net10.0-windows\ByteCanvas.genruntimeconfig.cache
+C:\Users\Tonil\source\repos\ByteCanvas\obj\Debug\net10.0-windows\ref\ByteCanvas.dll
+G:\UAT Computer Programming Grad\Ember Draft\bin\Debug\net10.0-windows\ByteCanvas.exe
+G:\UAT Computer Programming Grad\Ember Draft\bin\Debug\net10.0-windows\ByteCanvas.deps.json
+G:\UAT Computer Programming Grad\Ember Draft\bin\Debug\net10.0-windows\ByteCanvas.runtimeconfig.json
+G:\UAT Computer Programming Grad\Ember Draft\bin\Debug\net10.0-windows\ByteCanvas.dll
+G:\UAT Computer Programming Grad\Ember Draft\bin\Debug\net10.0-windows\ByteCanvas.pdb
+G:\UAT Computer Programming Grad\Ember Draft\obj\Debug\net10.0-windows\ByteCanvas.FormEmberDraft.resources
+G:\UAT Computer Programming Grad\Ember Draft\obj\Debug\net10.0-windows\ByteCanvas.csproj.GenerateResource.cache
+G:\UAT Computer Programming Grad\Ember Draft\obj\Debug\net10.0-windows\ByteCanvas.GeneratedMSBuildEditorConfig.editorconfig
+G:\UAT Computer Programming Grad\Ember Draft\obj\Debug\net10.0-windows\ByteCanvas.AssemblyInfoInputs.cache
+G:\UAT Computer Programming Grad\Ember Draft\obj\Debug\net10.0-windows\ByteCanvas.AssemblyInfo.cs
+G:\UAT Computer Programming Grad\Ember Draft\obj\Debug\net10.0-windows\ByteCanvas.csproj.CoreCompileInputs.cache
+G:\UAT Computer Programming Grad\Ember Draft\obj\Debug\net10.0-windows\ByteCanvas.dll
+G:\UAT Computer Programming Grad\Ember Draft\obj\Debug\net10.0-windows\refint\ByteCanvas.dll
+G:\UAT Computer Programming Grad\Ember Draft\obj\Debug\net10.0-windows\ByteCanvas.pdb
+G:\UAT Computer Programming Grad\Ember Draft\obj\Debug\net10.0-windows\ByteCanvas.genruntimeconfig.cache
+G:\UAT Computer Programming Grad\Ember Draft\obj\Debug\net10.0-windows\ref\ByteCanvas.dll
+G:\UAT Computer Programming Grad\Byte Canvas\bin\Debug\net10.0-windows\ByteCanvas.exe
+G:\UAT Computer Programming Grad\Byte Canvas\bin\Debug\net10.0-windows\ByteCanvas.deps.json
+G:\UAT Computer Programming Grad\Byte Canvas\bin\Debug\net10.0-windows\ByteCanvas.runtimeconfig.json
+G:\UAT Computer Programming Grad\Byte Canvas\bin\Debug\net10.0-windows\ByteCanvas.dll
+G:\UAT Computer Programming Grad\Byte Canvas\bin\Debug\net10.0-windows\ByteCanvas.pdb
+G:\UAT Computer Programming Grad\Byte Canvas\obj\Debug\net10.0-windows\ByteCanvas.FormByteCanvas.resources
+G:\UAT Computer Programming Grad\Byte Canvas\obj\Debug\net10.0-windows\ByteCanvas.csproj.GenerateResource.cache
+G:\UAT Computer Programming Grad\Byte Canvas\obj\Debug\net10.0-windows\ByteCanvas.GeneratedMSBuildEditorConfig.editorconfig
+G:\UAT Computer Programming Grad\Byte Canvas\obj\Debug\net10.0-windows\ByteCanvas.AssemblyInfoInputs.cache
+G:\UAT Computer Programming Grad\Byte Canvas\obj\Debug\net10.0-windows\ByteCanvas.AssemblyInfo.cs
+G:\UAT Computer Programming Grad\Byte Canvas\obj\Debug\net10.0-windows\ByteCanvas.csproj.CoreCompileInputs.cache
+G:\UAT Computer Programming Grad\Byte Canvas\obj\Debug\net10.0-windows\ByteCanvas.dll
+G:\UAT Computer Programming Grad\Byte Canvas\obj\Debug\net10.0-windows\refint\ByteCanvas.dll
+G:\UAT Computer Programming Grad\Byte Canvas\obj\Debug\net10.0-windows\ByteCanvas.pdb
+G:\UAT Computer Programming Grad\Byte Canvas\obj\Debug\net10.0-windows\ByteCanvas.genruntimeconfig.cache
+G:\UAT Computer Programming Grad\Byte Canvas\obj\Debug\net10.0-windows\ref\ByteCanvas.dll
+G:\UAT Computer Programming Grad\Byte Canvas\obj\Debug\net10.0-windows\ByteCanvas.Properties.Resources.resources

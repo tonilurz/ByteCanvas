@@ -1,0 +1,13 @@
+This weeks assignment I have coded just a few basic features to start off with.  I have just the standards created and working.
+Open
+New
+Save 
+Save As
+Exit 
+Undo
+Redo
+Cut
+Copy 
+Paste
+This was just the start to something that can be fun, exciting and useful.  It is nice to do actual projects that are useful and can help build skills at the same time. 
+For the future I want to enhance the basics with a much easier to use option.  I think that the editing should be buttons rather than a drop down menu as this is clumbsy when using it.  I spell checker and code checker are also something that I would like to integrate along with AI abilities also.  Adding some fun features would also be enjoyable in learning, like music and maybe even some animation.  The choices are endless.  This is a very useful tool that will be fun to develop more skills on.
